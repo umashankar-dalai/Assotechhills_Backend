@@ -1,0 +1,39 @@
+{
+  "name": "assotechhills---find-your-dream-home",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "start": "vite"
+  },
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "node-fetch": "^3.3.2",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.14.0",
+    "@vitejs/plugin-react": "^5.0.0",
+    "typescript": "~5.8.2",
+    "vite": "^6.4.1"
+  },
+  "description": "/**\r * © 2025 SuperXTech Solutions | https://www.superxtech.io\r * Proprietary code – part of the AssotechHills Project.\r * Unauthorized use or distribution is strictly prohibited.\r */",
+  "main": "index.js",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SuperXTech/Website_AssotechHills.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/SuperXTech/Website_AssotechHills/issues"
+  },
+  "homepage": "https://github.com/SuperXTech/Website_AssotechHills#readme"
+}
